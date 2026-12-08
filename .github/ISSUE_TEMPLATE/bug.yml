@@ -1,0 +1,28 @@
+name: Bug
+description: Something on a site is broken or wrong.
+labels: [bug]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The page or link where it happens.
+      placeholder: https://lists.workingvoid.com/...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: iPhone 15, Safari
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or console errors
