@@ -24,6 +24,7 @@
 | [Babble](https://babble.workingvoid.com) | Plain English into Comrade, uWu, pirate, Shakespeare, cowboy, corporate and more. |
 | [Shared List](https://lists.workingvoid.com) | One list on everyone's phone, live, even after a spell offline. |
 | [Time Finder](https://when.workingvoid.com) | When is everyone free? Everyone paints their free times; the best slots float up. |
+| [Divvy](https://divvy.workingvoid.com) | Split the bill from a photo of the receipt: everyone taps what they had, tax and tip split fairly, pay back in one tap. |
 
 ## Learning
 
